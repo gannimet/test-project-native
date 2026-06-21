@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Native</title>
+        <link rel="stylesheet" href="css/styles.css" type="text/css" />
+    </head>
+    <body>
+        <h1>Color Picker</h1>
+
+        <div class="color-picker">
+            <div class="preview" id="colorPickerPreview"></div>
+
+            <div class="color-inputs">
+                <div class="form-line">
+                    <label htmlFor="redInput">Red:</label>
+                    <input id="redInput" type="range" min="0" max="255" value="255" />
+                </div>
+
+                <div class="form-line">
+                    <label htmlFor="greenInput">Green:</label>
+                    <input id="greenInput" type="range" min="0" max="255" value="255" />
+                </div>
+
+                <div class="form-line">
+                    <label htmlFor="blueInput">Blue:</label>
+                    <input id="blueInput" type="range" min="0" max="255" value="255" />
+                </div>
+            </div>
+        </div>
+
+        <script src="js/colors.js" type="module"></script>
+    </body>
+</html>
